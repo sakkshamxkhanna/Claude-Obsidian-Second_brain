@@ -1,0 +1,11 @@
+# Obsidian — user-specific layout, changes every session
+.obsidian/workspace.json
+
+# Raw personal data — never commit to version control
+raw/
+
+# macOS
+.DS_Store
+
+# Automation logs
+.automation/*.log
